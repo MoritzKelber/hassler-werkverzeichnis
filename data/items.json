@@ -1,4 +1,13 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "items:D-Mbs-mus-ms-6969",
+      "@type": "Item",
+      "label": "mus.ms. 69",
+      "exemplifies": "manifestations:D-Mbs-mus-ms-6969",
+      "keeper": "institutions:D-Mbs",
+      "shelfmark": "mus.ms. 69"
+    }
+  ]
 }

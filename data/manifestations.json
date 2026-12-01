@@ -1726,6 +1726,28 @@
       "sameAs": [
         "http://digital.slub-dresden.de/id1755866216"
       ]
+    },
+    {
+      "@id": "manifestations:D-Mbs-mus-ms-6969",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Testtitel"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Manuscript"
+      ],
+      "identifiers": [
+        {
+          "list": "Sigle",
+          "value": "D-Mbs mus.ms. 6969"
+        }
+      ],
+      "sourceType": "Chorbuch",
+      "dating": "1569"
     }
   ]
 }
