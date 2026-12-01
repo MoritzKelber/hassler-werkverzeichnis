@@ -1,4 +1,284 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "expressions:1",
+      "@type": "Expression",
+      "label": "Dum complerentur dies Pentecostes",
+      "instrumentation": "instrumentations:8",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:2",
+      "@type": "Expression",
+      "label": "Hodie Christus natus est",
+      "instrumentation": "instrumentations:10",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:3",
+      "@type": "Expression",
+      "label": "Nuptiae factae sunt",
+      "instrumentation": "instrumentations:12",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:4",
+      "@type": "Expression",
+      "label": "Jubilate Deo omnis terra [2. p. Nos autem populus ejus] [Ps. 99]",
+      "instrumentation": "instrumentations:8",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:5",
+      "@type": "Expression",
+      "label": "Cantate Domino canticum novum",
+      "instrumentation": "instrumentations:5",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:6",
+      "@type": "Expression",
+      "label": "Verbum caro factum est",
+      "instrumentation": "instrumentations:6",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:7",
+      "@type": "Expression",
+      "label": "Nunc dimittis servum tuum",
+      "instrumentation": "instrumentations:5",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:8",
+      "@type": "Expression",
+      "label": "Deus noster refugium [2. p. Deus in medio ejus]",
+      "instrumentation": "instrumentations:6",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:9",
+      "@type": "Expression",
+      "label": "Deus, Deus meus",
+      "instrumentation": "instrumentations:6",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:10",
+      "@type": "Expression",
+      "label": "Domine Dominus noster [2. p. Quid est homo]",
+      "instrumentation": "instrumentations:5",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:11",
+      "@type": "Expression",
+      "label": "Expurgate vetus fermentum",
+      "instrumentation": "instrumentations:6",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:12",
+      "@type": "Expression",
+      "label": "In convertendo Dominus [2. p. Converte, Domine, captivitatem nostram]",
+      "instrumentation": "instrumentations:6",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:13",
+      "@type": "Expression",
+      "label": "O Altitudo divitiarum",
+      "instrumentation": "instrumentations:7",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:14",
+      "@type": "Expression",
+      "label": "Quem in coelo et in terra [2. p. Ecce enim qui a te deficiunt]",
+      "instrumentation": "instrumentations:5",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:15",
+      "@type": "Expression",
+      "label": "Tribus miraculis ornatum diem",
+      "instrumentation": "instrumentations:6",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:16",
+      "@type": "Expression",
+      "label": "Ascendo ad patrem meum",
+      "instrumentation": "instrumentations:5",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:17",
+      "@type": "Expression",
+      "label": "Angelus Domini descendit",
+      "instrumentation": "instrumentations:8",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:18",
+      "@type": "Expression",
+      "label": "Laudate pueri Dominum",
+      "instrumentation": "instrumentations:8",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:19",
+      "@type": "Expression",
+      "label": "Angelus ad pastores ait",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:20",
+      "@type": "Expression",
+      "label": "Beata es, virgo Maria",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:21",
+      "@type": "Expression",
+      "label": "Beatus vir qui non abiit  [2. p. Et erit tanquam lignum]",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:22",
+      "@type": "Expression",
+      "label": "Diligam te Domine",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:23",
+      "@type": "Expression",
+      "label": "Dixit Maria ad Angelum",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:24",
+      "@type": "Expression",
+      "label": "Domine Deus meus",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:25",
+      "@type": "Expression",
+      "label": "Duo Seraphim clamabant",
+      "instrumentation": "instrumentations:12",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:26",
+      "@type": "Expression",
+      "label": "Ego sum resurrectio et vita",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:27",
+      "@type": "Expression",
+      "label": "Inter natos mulierum",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:28",
+      "@type": "Expression",
+      "label": "Laudate Dominum in sanctis ejus (1)",
+      "instrumentation": "instrumentations:8",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:29",
+      "@type": "Expression",
+      "label": "Levavi oculos meos [2. p. Ecce non dormitabit, 3. p. Dominus custodit te] 5v.,",
+      "instrumentation": "instrumentations:5",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:30",
+      "@type": "Expression",
+      "label": "Quia vidisti me, Thoma",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    },
+    {
+      "@id": "expressions:31",
+      "@type": "Expression",
+      "label": "Tu es Petrus",
+      "instrumentation": "instrumentations:4",
+      "languages": [
+        "terms:Latin"
+      ]
+    }
+  ]
 }

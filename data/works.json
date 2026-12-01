@@ -1,4 +1,997 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "works:1",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Dum complerentur dies Pentecostes"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "1"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:1"
+      ]
+    },
+    {
+      "@id": "works:2",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Hodie Christus natus est"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "2"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:2"
+      ]
+    },
+    {
+      "@id": "works:3",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Nuptiae factae sunt"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "3"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:3"
+      ]
+    },
+    {
+      "@id": "works:4",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Jubilate Deo omnis terra [2. p. Nos autem populus ejus] [Ps. 99]"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "4"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:4"
+      ]
+    },
+    {
+      "@id": "works:5",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Cantate Domino canticum novum"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "5"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:5"
+      ]
+    },
+    {
+      "@id": "works:6",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Verbum caro factum est"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "6"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:6"
+      ]
+    },
+    {
+      "@id": "works:7",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Nunc dimittis servum tuum"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "7"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:7"
+      ]
+    },
+    {
+      "@id": "works:8",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Deus noster refugium [2. p. Deus in medio ejus]"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "8"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:8"
+      ]
+    },
+    {
+      "@id": "works:9",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Deus, Deus meus"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "9"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:9"
+      ]
+    },
+    {
+      "@id": "works:10",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Domine Dominus noster [2. p. Quid est homo]"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "10"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:10"
+      ]
+    },
+    {
+      "@id": "works:11",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Expurgate vetus fermentum"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "11"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:11"
+      ]
+    },
+    {
+      "@id": "works:12",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "In convertendo Dominus [2. p. Converte, Domine, captivitatem nostram]"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "12"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:12"
+      ]
+    },
+    {
+      "@id": "works:13",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "O Altitudo divitiarum"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "13"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:13"
+      ]
+    },
+    {
+      "@id": "works:14",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Quem in coelo et in terra [2. p. Ecce enim qui a te deficiunt]"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "14"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:14"
+      ]
+    },
+    {
+      "@id": "works:15",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Tribus miraculis ornatum diem"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "15"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:15"
+      ]
+    },
+    {
+      "@id": "works:16",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Ascendo ad patrem meum"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "16"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:16"
+      ]
+    },
+    {
+      "@id": "works:17",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Angelus Domini descendit"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "17"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:17"
+      ]
+    },
+    {
+      "@id": "works:18",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Laudate pueri Dominum"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "18"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:18"
+      ]
+    },
+    {
+      "@id": "works:19",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Angelus ad pastores ait"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "19"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:19"
+      ]
+    },
+    {
+      "@id": "works:20",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Beata es, virgo Maria"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "20"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:20"
+      ]
+    },
+    {
+      "@id": "works:21",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Beatus vir qui non abiit  [2. p. Et erit tanquam lignum]"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "21"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:21"
+      ]
+    },
+    {
+      "@id": "works:22",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Diligam te Domine"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "22"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:22"
+      ]
+    },
+    {
+      "@id": "works:23",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Dixit Maria ad Angelum"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "23"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:23"
+      ]
+    },
+    {
+      "@id": "works:24",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Domine Deus meus"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "24"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:24"
+      ]
+    },
+    {
+      "@id": "works:25",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Duo Seraphim clamabant"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "25"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:25"
+      ]
+    },
+    {
+      "@id": "works:26",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Ego sum resurrectio et vita"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "26"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:26"
+      ]
+    },
+    {
+      "@id": "works:27",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Inter natos mulierum"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "27"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:27"
+      ]
+    },
+    {
+      "@id": "works:28",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Laudate Dominum in sanctis ejus (1)"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "28"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:28"
+      ]
+    },
+    {
+      "@id": "works:29",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Levavi oculos meos [2. p. Ecce non dormitabit, 3. p. Dominus custodit te] 5v.,"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "29"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:29"
+      ]
+    },
+    {
+      "@id": "works:30",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Quia vidisti me, Thoma"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "30"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:30"
+      ]
+    },
+    {
+      "@id": "works:31",
+      "@type": "Work",
+      "titles": [
+        {
+          "text": {
+            "la": "Tu es Petrus"
+          },
+          "type": "terms:MainTitle"
+        }
+      ],
+      "identifiers": [
+        {
+          "list": "HV",
+          "value": "31"
+        }
+      ],
+      "citations": [
+        {
+          "inBibliography": "bibliography:C-I"
+        }
+      ],
+      "contributors": [
+        {
+          "agent": "persons:hassler",
+          "role": "terms:Composer"
+        }
+      ],
+      "realisedIn": [
+        "expressions:31"
+      ]
+    }
+  ]
 }

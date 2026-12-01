@@ -1,4 +1,10 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "bibliography:C-I",
+      "@type": "Bibliography",
+      "abbreviation": "C I"
+    }
+  ]
 }
