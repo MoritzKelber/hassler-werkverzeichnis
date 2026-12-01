@@ -1,4 +1,1731 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "manifestations:A-I-H-2335",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Canzonette a quatro voci"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2335"
+        }
+      ],
+      "publication": {
+        "startDate": "1590-01-01",
+        "endDate": "1590-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Katharina Gerlach"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00074120-5"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2323",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Cantiones sacrae, de festis praecipuis totius anni […]. Privilegio sacrae Caes: Maiestatis peculiari 4–12v."
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2323"
+        }
+      ],
+      "publication": {
+        "startDate": "1591-01-01",
+        "endDate": "1591-12-31",
+        "place": "places:Augsburg",
+        "publisherName": "Valentin Schönigk"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://doi.org/10.3931/e-rara-102363"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2339",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "MADRIGALI à 5. 6. 7. & 8. voci. di Giouanne Leone Hasler"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2339"
+        }
+      ],
+      "publication": {
+        "startDate": "1596-01-01",
+        "endDate": "1596-12-31",
+        "place": "places:Augsburg",
+        "publisherName": "Valentin Schönigk"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://www.e-rara.ch/bau_1/doi/10.3931/e-rara-102366"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2336",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Neüe Teütsche gesang nach art der welschen Madrigalien und Canzonetten, mit 4, 5, 6, unnd 8 Stimmen"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2336"
+        }
+      ],
+      "publication": {
+        "startDate": "1596-01-01",
+        "endDate": "1596-12-31",
+        "place": "places:Augsburg",
+        "publisherName": "Valentin Schönigk"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00080455-7"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2324",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Cantiones sacrae […] editio altera. Ab ipso autore correcta, & motectis aliquot aucta"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2324"
+        }
+      ],
+      "publication": {
+        "startDate": "1597-01-01",
+        "endDate": "1597-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kauffmann"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://digital.slub-dresden.de/id496608940"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2327",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Missae quaternis, V. VI. et VIII. vocibus. Cum privilegio S.C.Majestatis peculiari, Nbg. 1599"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2327"
+        }
+      ],
+      "publication": {
+        "startDate": "1599-01-01",
+        "endDate": "1599-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kauffmann"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://digital.slub-dresden.de/id496612948"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2328",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Sacri concentus […] editio nova, cum privilegio S. Cesar. Maiestatis 4–12v.,"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2328"
+        }
+      ],
+      "publication": {
+        "startDate": "1601-01-01",
+        "endDate": "1601-12-31",
+        "place": "places:Augsburg",
+        "publisherName": "Valentin Schönigk"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb00094214-4"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2340",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Lustgarten Neuer Teutscher Gesäng, Balletti, Galliarden vnd Intraden"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2340"
+        }
+      ],
+      "publication": {
+        "startDate": "1601-01-01",
+        "endDate": "1601-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://nbn-resolving.de/urn:nbn:de:gbv:32-1-10001459241"
+      ],
+      "notes": [
+        {
+          "html": "Lustgarten Neuer Teutscher Gesäng, Balletti, Galliarden vnd Intraden : mit 4, 5, 6 vnd 8 Stimmen / Componirt durch Hanns Leo Haßler von Nürmberg"
+        }
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2337",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Neue Teutsche Gesäng"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2337"
+        }
+      ],
+      "publication": {
+        "startDate": "1604-01-01",
+        "endDate": "1604-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00094156-1"
+      ],
+      "notes": [
+        {
+          "html": "Neue Teutsche Gesäng/ | nach art der Welschen Madrigalien | vnd Canzonetten/ mit 4. 5. 6. vnd | 8. Stimmen. | BASIS. | Mit Röm. Kays. May. Freyheit nicht nach zu trucken. | Gedruckt zu Nürnberg durch Pau= | lum Kauffmann. | M D CIIII"
+        }
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2341",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Lustgarten Neuer Teutscher Gesäng"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2341"
+        }
+      ],
+      "publication": {
+        "startDate": "1605-01-01",
+        "endDate": "1605-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch",
+      "notes": [
+        {
+          "html": "Lustgarten | Neuer Teutscher Gesäng/ | Balletti, Galliarden vnd Intraden/ | mit 4. 5. 6. vnd 8. Stimmen: | Componiert durch | Hans Leo Haßler von Nürmberg. | CANTVS. | Mit Röm. Käys. May. Freyheit | nicht nach zu drucken. | Zu Nürnberg bey Paul Kauffnann. | MDCV."
+        }
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2339a",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Madrigali a 5. 6. 7. & 8. voci"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2339a"
+        }
+      ],
+      "publication": {
+        "startDate": "1606-01-01",
+        "endDate": "1606-12-31",
+        "place": "places:Augsburg",
+        "publisherName": "Valentin Schönigk"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:A-I-H-2343",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "MELOS GRATVLATORIVM"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2343"
+        }
+      ],
+      "publication": {
+        "startDate": "1606-01-01",
+        "endDate": "1606-12-31",
+        "place": "places:Strassburg",
+        "publisherName": "Anton Bertram"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00094245-6"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2325",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Cantiones sacrae […] editio tertia"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2325"
+        }
+      ],
+      "publication": {
+        "startDate": "1607-01-01",
+        "endDate": "1607-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kauffmann,"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:A-I-H-2330",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Psalmen vnd Christliche Gesäng : mit vier Stimmen mit vier Stimmen, auff die Melodeyen fugweisz componiert"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2330"
+        }
+      ],
+      "publication": {
+        "startDate": "1607-01-01",
+        "endDate": "1607-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://nbn-resolving.de/urn:nbn:de:bsz:14-db-id4778459322"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2332",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Kirchengesäng: Psalmen und geistliche Lieder, auff die gemeinen Melodeyen mit vier Stimmen simpliciter gesetzt"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2332"
+        }
+      ],
+      "publication": {
+        "startDate": "1608-01-01",
+        "endDate": "1608-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00094210-3"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2338",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "NEue Teutsche Gesäng vnd Lieder"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2338"
+        }
+      ],
+      "publication": {
+        "startDate": "1609-01-01",
+        "endDate": "1609-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb00094157-7"
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2342",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Lustgarten neuer teutscher Gesäng"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2342"
+        }
+      ],
+      "publication": {
+        "startDate": "1610-01-01",
+        "endDate": "1610-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:A-I-H-2326",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Cantiones Sacrae"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2326"
+        }
+      ],
+      "publication": {
+        "startDate": "1612-01-01",
+        "endDate": "1612-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:A-I-H-2329",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Sacri concentus […] editio altera, correcta, & motectis aliquot aucta"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2329"
+        }
+      ],
+      "publication": {
+        "startDate": "1612-01-01",
+        "endDate": "1612-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kauffmann,"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:A-I-H-2344",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Venusgarten"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2344"
+        }
+      ],
+      "publication": {
+        "startDate": "1615-01-01",
+        "endDate": "1615-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Paul Kaufmann"
+      },
+      "sourceType": "Stimmbuch",
+      "notes": [
+        {
+          "html": "Venusgarten: | oder | Neue lustige liebliche Täntz/ | Teutscher vnd Polnischer art/ auch Galliar= | den vnd Intraden/ mit 4. 5. 6. stimmen/ mit vnd ohne Text/ zur | Musicalischen kurtzweil vnd recreation den Vocal vnd Instru= | mentalmusicanten zum besten/ auß vnterschiedlichen Exem= | plarn in ein Opusculum zusammen gebracht/ | vnd componirt | durch | Hanns Leo Haßler von Nürmberg/ | Vnd | Valentin Haußmann Gerbipol. | TENOR. | Gedruckt zu Nürnberg/ bey vnd in ver= | legung Paul Kauffmanns. | MDCXV."
+        }
+      ]
+    },
+    {
+      "@id": "manifestations:A-I-H-2334",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Litanies"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2334"
+        }
+      ],
+      "publication": {
+        "startDate": "1619-01-01",
+        "endDate": "1619-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Balthasar Scherff"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:A-I-H-2333",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "KirchenGesäng: | Psalmen vnd geistliche Lie= | der/ von weiland Herrn | Johann Leo Haßler / [sign for etc.] | Auff die gemeinen Melodeyen/ mit vier Stim= | men simpliciter gesetzt."
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "A/I H 2333"
+        }
+      ],
+      "publication": {
+        "startDate": "1637-01-01",
+        "endDate": "1637-12-31",
+        "place": "places:Nuernberg",
+        "publisherName": "Jeremias Dümler"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://sachsen.digital/werkansicht?tx_dlf[id]=352133&tx_dlf[page]=1"
+      ]
+    },
+    {
+      "@id": "manifestations:1588-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Continuatio cantionum sacrarum […] studio & opera Friderici Lindneri 4–8v. (und mehr)"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1588#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1588-01-01",
+        "endDate": "1588-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00086037-7"
+      ]
+    },
+    {
+      "@id": "manifestations:1591-26",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Compendium musicae […] studio & opera Adami Gumpelzhaimeri"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1591#26"
+        }
+      ],
+      "publication": {
+        "startDate": "1591-01-01",
+        "endDate": "1591-12-31",
+        "place": "places:Augsburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1594-19",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Florilegium omnis fere"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1594#19"
+        }
+      ],
+      "publication": {
+        "startDate": "1594-01-01",
+        "endDate": "1594-12-31",
+        "place": "places:Koeln"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1595-14",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Compendium musicae latino-germanicum"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1595#14"
+        }
+      ],
+      "publication": {
+        "startDate": "1595-01-01",
+        "endDate": "1595-12-31",
+        "place": "places:Augsburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1596-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Thesaurus litaniarum"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1596#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1596-01-01",
+        "endDate": "1596-12-31",
+        "place": "places:Muenchen"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1597-13",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Fiori del giardino di diversi excellentissimi autori 4–9v."
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1597#13"
+        }
+      ],
+      "publication": {
+        "startDate": "1597-01-01",
+        "endDate": "1597-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00080458-3"
+      ]
+    },
+    {
+      "@id": "manifestations:1598-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Sacrae symphoniae, diversorum excellentissimorum authorum […] tàm vivis, quàm instrumentalibus accomodatae 4–16v."
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1598#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1598-01-01",
+        "endDate": "1598-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00072043-6"
+      ]
+    },
+    {
+      "@id": "manifestations:1600-10",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Compendium musicae latino-germanicum"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1600#10"
+        }
+      ],
+      "publication": {
+        "startDate": "1600-01-01",
+        "endDate": "1600-12-31",
+        "place": "places:Augsburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1600-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Sacrarum symphoniarum continuatio"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1600#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1600-01-01",
+        "endDate": "1600-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00072044-1"
+      ]
+    },
+    {
+      "@id": "manifestations:1600-5a",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Flores musicae"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1600#5a"
+        }
+      ],
+      "publication": {
+        "startDate": "1600-01-01",
+        "endDate": "1600-12-31",
+        "place": "places:Heidelberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1600-6",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Florum musicae a Ioanne Rudenio lipsiense"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1600#6"
+        }
+      ],
+      "publication": {
+        "startDate": "1600-01-01",
+        "endDate": "1600-12-31",
+        "place": "places:Heidelberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1601-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Sacrae symphoniae Vol. 2"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1601#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1601-01-01",
+        "endDate": "1601-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00072039-8"
+      ]
+    },
+    {
+      "@id": "manifestations:1603-1",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Florilegium selectissimarum cantionum"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1603#1"
+        }
+      ],
+      "publication": {
+        "startDate": "1603-01-01",
+        "endDate": "1603-12-31",
+        "place": "places:Leipzig"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://digital.slub-dresden.de/id183121041X"
+      ]
+    },
+    {
+      "@id": "manifestations:1604-7",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Rosetum Marianum"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1604#7"
+        }
+      ],
+      "publication": {
+        "startDate": "1604-01-01",
+        "endDate": "1604-12-31",
+        "place": "places:Dillingen"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1604-1",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Psalmus LI"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1604#1"
+        }
+      ],
+      "publication": {
+        "startDate": "1605-01-01",
+        "endDate": "1605-12-31",
+        "place": "places:Augsburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1604-12",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "De' fiori del giaedino"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1604#12"
+        }
+      ],
+      "publication": {
+        "startDate": "1605-01-01",
+        "endDate": "1605-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1605-21",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Compendium musicae Latino-Germanicum"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1605/21"
+        }
+      ],
+      "publication": {
+        "startDate": "1605-01-01",
+        "endDate": "1605-12-31",
+        "place": "places:Augsburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1606-6",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Hortus musicalis, variis antea diversorum authorum, Lib. 1"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1606#6"
+        }
+      ],
+      "publication": {
+        "startDate": "1606-01-01",
+        "endDate": "1606-12-31",
+        "place": "places:Passau"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1607-29",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Tabulatur Buch"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1607#29"
+        }
+      ],
+      "publication": {
+        "startDate": "1607-01-01",
+        "endDate": "1607-12-31",
+        "place": "places:Strassburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1609-28",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Musikalischer Zeitvertreiber"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1609#28"
+        }
+      ],
+      "publication": {
+        "startDate": "1609-01-01",
+        "endDate": "1609-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:c-1610-18",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Odae suavissimae"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "[c.1610/18],"
+        }
+      ],
+      "publication": {
+        "label": "ca.",
+        "startDate": "1610-01-01",
+        "endDate": "1610-12-31",
+        "place": "places:o-O"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1611-1",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Promptuarii musici, sacras harmonias sive motetas 5–8v"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1611#1"
+        }
+      ],
+      "publication": {
+        "startDate": "1611-01-01",
+        "endDate": "1611-12-31",
+        "place": "places:Strassburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1612-3",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Promptuarii musici […] pars altera 5–8v."
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1612#3"
+        }
+      ],
+      "publication": {
+        "startDate": "1612-01-01",
+        "endDate": "1612-12-31",
+        "place": "places:Strassburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1613-1",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Sacrae symphoniae"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1613#1"
+        }
+      ],
+      "publication": {
+        "startDate": "1613-01-01",
+        "endDate": "1613-12-31"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1613-6a",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Harmoniae sacrae"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1613#6a"
+        }
+      ],
+      "publication": {
+        "startDate": "1613-01-01",
+        "endDate": "1613-12-31",
+        "place": "places:Goerlitz"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1613-13",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Rest musicalisches Streitkränzleins"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1613#13"
+        }
+      ],
+      "publication": {
+        "startDate": "1613-01-01",
+        "endDate": "1613-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1615-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Reliquiae sacrorum concentuum Giovan Gabrielis, Iohan-Leonis Hasleri"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1615#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1615-01-01",
+        "endDate": "1615-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00074204-1"
+      ]
+    },
+    {
+      "@id": "manifestations:1615-24",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Testudo gallo-garmanica"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1615#24"
+        }
+      ],
+      "publication": {
+        "startDate": "1615-01-01",
+        "endDate": "1615-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1617-1",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Promptuarii musici […] pars quarta"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1617#1"
+        }
+      ],
+      "publication": {
+        "startDate": "1617-01-01",
+        "endDate": "1617-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1617-24",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Nova musices organicae tabulatura"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1617#24"
+        }
+      ],
+      "publication": {
+        "startDate": "1617-01-01",
+        "endDate": "1617-12-31",
+        "place": "places:Basel"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1618-1",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Florilegium portense"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1618#1"
+        }
+      ],
+      "publication": {
+        "startDate": "1618-01-01",
+        "endDate": "1618-12-31",
+        "place": "places:Leipzig"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1621-1",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Florilegii Musici Portensis"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1621#1"
+        }
+      ],
+      "publication": {
+        "startDate": "1621-01-01",
+        "endDate": "1621-12-31",
+        "place": "places:Leipzig"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1622-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Promptuarii musici"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1622#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1622-01-01",
+        "endDate": "1622-12-31",
+        "place": "places:Strassburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1622-15",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Auserlesene anmutige schöne Gesänglein"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1622#15"
+        }
+      ],
+      "publication": {
+        "startDate": "1622-01-01",
+        "endDate": "1622-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1623-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Promptuarii musici"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1623#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1623-01-01",
+        "endDate": "1623-12-31",
+        "place": "places:Strassburg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb00073472-2"
+      ]
+    },
+    {
+      "@id": "manifestations:1626-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Deliciae sacrae"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1626#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1626-01-01",
+        "endDate": "1626-12-31",
+        "place": "places:Ingolstadt"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1627-1",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Promptuarii musici"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1627#1"
+        }
+      ],
+      "publication": {
+        "startDate": "1627-01-01",
+        "endDate": "1627-12-31",
+        "place": "places:Strassburg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1627-8",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Musicalischer Interim"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1627#8"
+        }
+      ],
+      "publication": {
+        "startDate": "1627-01-01",
+        "endDate": "1627-12-31",
+        "place": "places:Wittenberg"
+      },
+      "sourceType": "Stimmbuch"
+    },
+    {
+      "@id": "manifestations:1628-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Corolla musica missarum"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1628#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1628-01-01",
+        "endDate": "1628-12-31",
+        "place": "places:Strassburg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://www.bibliotecamusica.it/cmbm/viewschedatwbca.asp?path=/cmbm/images/ripro/gaspari/_V/V150/"
+      ]
+    },
+    {
+      "@id": "manifestations:1637-2",
+      "@type": "Manifestation",
+      "titles": [
+        {
+          "text": {
+            "@none": "Kirchengesäng"
+          }
+        }
+      ],
+      "classifications": [
+        "terms:Print"
+      ],
+      "identifiers": [
+        {
+          "list": "RISM",
+          "value": "1637#2"
+        }
+      ],
+      "publication": {
+        "startDate": "1637-01-01",
+        "endDate": "1637-12-31",
+        "place": "places:Nuernberg"
+      },
+      "sourceType": "Stimmbuch",
+      "sameAs": [
+        "http://digital.slub-dresden.de/id1755866216"
+      ]
+    }
+  ]
 }
