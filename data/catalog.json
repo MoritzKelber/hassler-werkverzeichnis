@@ -2,6 +2,8 @@
   "@context": "../schema/context.jsonld",
   "@id": "urn:uuid:dataCatalogs/catalog",
   "@type": "Catalogue",
-  "label": "Name des Werkverzeichnisses",
-  "catalogueAbbreviation": "WV"
+  "label": "Werkverzeichnis Hans Leo Hassler",
+  "catalogueAbbreviation": "HV",
+  "composer": "persons:hassler",
+  "description": "Das erste Verzeichnis der Werke Hans Leo Hasslers, das die gedruckte und die handschriftliche Überlieferung in den Blick nimmt."
 }
