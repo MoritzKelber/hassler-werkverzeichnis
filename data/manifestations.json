@@ -652,10 +652,7 @@
         "place": "places:Nuernberg",
         "publisherName": "Jeremias Dümler"
       },
-      "sourceType": "Stimmbuch",
-      "sameAs": [
-        "https://sachsen.digital/werkansicht?tx_dlf[id]=352133&tx_dlf[page]=1"
-      ]
+      "sourceType": "Stimmbuch"
     },
     {
       "@id": "manifestations:1588-2",
