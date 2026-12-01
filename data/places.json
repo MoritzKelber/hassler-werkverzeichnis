@@ -1,4 +1,75 @@
 {
   "@context": "../schema/context.jsonld",
-  "entries": []
+  "entries": [
+    {
+      "@id": "places:Nuernberg",
+      "@type": "Place",
+      "name": "Nürnberg"
+    },
+    {
+      "@id": "places:Augsburg",
+      "@type": "Place",
+      "name": "Augsburg"
+    },
+    {
+      "@id": "places:Strassburg",
+      "@type": "Place",
+      "name": "Straßburg"
+    },
+    {
+      "@id": "places:Koeln",
+      "@type": "Place",
+      "name": "Köln"
+    },
+    {
+      "@id": "places:Muenchen",
+      "@type": "Place",
+      "name": "München"
+    },
+    {
+      "@id": "places:Heidelberg",
+      "@type": "Place",
+      "name": "Heidelberg"
+    },
+    {
+      "@id": "places:Leipzig",
+      "@type": "Place",
+      "name": "Leipzig"
+    },
+    {
+      "@id": "places:Dillingen",
+      "@type": "Place",
+      "name": "Dillingen"
+    },
+    {
+      "@id": "places:Passau",
+      "@type": "Place",
+      "name": "Passau"
+    },
+    {
+      "@id": "places:o-O",
+      "@type": "Place",
+      "name": "o. O."
+    },
+    {
+      "@id": "places:Goerlitz",
+      "@type": "Place",
+      "name": "Görlitz"
+    },
+    {
+      "@id": "places:Basel",
+      "@type": "Place",
+      "name": "Basel"
+    },
+    {
+      "@id": "places:Ingolstadt",
+      "@type": "Place",
+      "name": "Ingolstadt"
+    },
+    {
+      "@id": "places:Wittenberg",
+      "@type": "Place",
+      "name": "Wittenberg"
+    }
+  ]
 }
